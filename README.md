@@ -44,13 +44,13 @@ Web simplificada em HTML e CSS (PHP + HTML/CSS)
 6. UI - Beatriz
 
 AEP
-- ~~Cadastrar o Cliente (Gabriel)~~
-- ~~Assentos (Beatriz)~~
+- ~~Cadastrar o Cliente~~ (Gabriel)
+- ~~Assentos~~ (Beatriz)
   1. ~~Ocupar Assentos~~
   2. ~~Assentos VIP~~
-  3. ~~Fila~~
+  3. ~~Fila~~ (Guilherme)
 - ~~Ingressos~~
-  1. ~~Categoria (Beatriz)~~
+  1. ~~Categoria~~ (Beatriz)
      * ~~Inteira~~
      * ~~Meia-entrada~~
      * ~~VIP~~
@@ -62,7 +62,7 @@ AEP
   3. Relatório de Vendas (Beatriz)
      * QuickSort
      * Busca por código
-  5. Conta de Usurário 
+  5. Conta de Usurário  
 - Front-end (Gabriel)
   1. HTML e CSS (Gabriel)
      * ~~Tela de Login (Gabriel)~~
