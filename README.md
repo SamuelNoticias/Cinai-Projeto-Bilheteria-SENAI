@@ -56,7 +56,7 @@ AEP
      * ~~VIP~~
   2. Código
 - Financeiro
-  1. Histórico de Compras (Beatriz)
+  1. Histórico de Compras (Beatriz - 02/12) ?
      * Undo
      * Devolver Ingresso ao mapa de assentos
   3. Relatório de Vendas (Beatriz)
