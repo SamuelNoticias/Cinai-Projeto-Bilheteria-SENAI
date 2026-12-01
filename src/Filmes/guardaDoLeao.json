@@ -1,0 +1,58 @@
+
+{
+    "Inteira": [
+        [
+            {"cadeira": 1, "cliente": null, "codigo": null},
+            {"cadeira": 2, "cliente": null, "codigo": null},
+            {"cadeira": 3, "cliente": null, "codigo": null},
+            {"cadeira": 4, "cliente": null, "codigo": null},
+            {"cadeira": 5, "cliente": null, "codigo": null}
+        ],
+        [
+            {"cadeira": 1, "cliente": null, "codigo": null},
+            {"cadeira": 2, "cliente": null, "codigo": null},
+            {"cadeira": 3, "cliente": null, "codigo": null},
+            {"cadeira": 4, "cliente": null, "codigo": null},
+            {"cadeira": 5, "cliente": null, "codigo": null}
+        ],
+        [
+            {"cadeira": 1, "cliente": null, "codigo": null},
+            {"cadeira": 2, "cliente": null, "codigo": null},
+            {"cadeira": 3, "cliente": null, "codigo": null},
+            {"cadeira": 4, "cliente": null, "codigo": null},
+            {"cadeira": 5, "cliente": null, "codigo": null}
+        ]
+    ],
+    "VIP": [
+        [
+            {"cadeira": 1, "cliente": null, "codigo": null},
+            {"cadeira": 2, "cliente": null, "codigo": null},
+            {"cadeira": 3, "cliente": null, "codigo": null},
+            {"cadeira": 4, "cliente": null, "codigo": null},
+            {"cadeira": 5, "cliente": null, "codigo": null}
+        ],
+        [
+            {"cadeira": 1, "cliente": null, "codigo": null},
+            {"cadeira": 2, "cliente": null, "codigo": null},
+            {"cadeira": 3, "cliente": null, "codigo": null},
+            {"cadeira": 4, "cliente": null, "codigo": null},
+            {"cadeira": 5, "cliente": null, "codigo": null}
+        ]
+    ],
+    "Meia-Entrada": [
+        [
+            {"cadeira": 1, "cliente": null, "codigo": null},
+            {"cadeira": 2, "cliente": null, "codigo": null},
+            {"cadeira": 3, "cliente": null, "codigo": null},
+            {"cadeira": 4, "cliente": null, "codigo": null},
+            {"cadeira": 5, "cliente": null, "codigo": null}
+        ],
+        [
+            {"cadeira": 1, "cliente": null, "codigo": null},
+            {"cadeira": 2, "cliente": null, "codigo": null},
+            {"cadeira": 3, "cliente": null, "codigo": null},
+            {"cadeira": 4, "cliente": null, "codigo": null},
+            {"cadeira": 5, "cliente": null, "codigo": null}
+        ]
+    ]
+}
