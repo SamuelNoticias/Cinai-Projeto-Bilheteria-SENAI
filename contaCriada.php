@@ -1,23 +1,25 @@
+<!-- tela para quando a conta for criada -->
 <?php
-<<<<<<< HEAD
-=======
- 
-
->>>>>>> e951cd4c24d54c6cbfa41e73004f16568e2eff1c
-    $conteudo = json_encode($_POST, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
-    //var_dump($conteudo);
-    //exit();
-
-
-
+    include "src\cliente.php";
+    $_POST["id"] = uniqid();
+    if(cadastrarCliente($_POST,"usuarios.json") == true)
+    {
+       
+        echo 
+        "<script>
+            alert('Usuario cadastrado');
+            window.location.href = 'index.php';
+        </script>";
+    }
+    else
+    {
+        echo 
+        "<script>
+            alert('Usuário já existe!');
+            window.location.href = 'criarConta.php';
+        </script>";
+    }
     
-    if(str_contains(file_get_contents("usuarios.json"), $_POST["email"]) == true) {
-        echo "usuario ja existe";
-    }
-    else {
-        echo "usuario cadastrado";
-        file_put_contents("usuarios.json", $conteudo, FILE_APPEND);
-    }
 ?>
 
 <!DOCTYPE html>
@@ -31,13 +33,6 @@
 </head>
 
 <body>
-    <div class="cortina">
-        <img src="Assets\em_cima-removebg-preview.png" class="img-base" alt="Imagem de fundo">
-    </div>
-    <div class="cortinas">
-        <img src="Assets\esquerda-removebg-preview.png" class="cortina-esquerda" alt="cortina esquerda">
-        <img src="Assets\direita-removebg-preview.png" class="cortina-direita" alt="cortina direita"> 
-    </div>
     <section class="container">
         <div class="amarela">
             <h1>Conta criada com sucesso!</h1>
