@@ -1,14 +1,25 @@
+<!-- tela quando o usuário tenta fazer login -->
 <?php
-    extract($_POST);
-    $conteudo = "\n[\n    Nome: $nome\n    Email: $email\n    Senha: $senha\n]";
+    session_start();
+    include_once('src/cliente.php');
+
+    $resultado = localizarClientePorEmail($_POST['email']);
     
-    if(str_contains(file_get_contents("usuarios.txt"), $email) == true) {
-        echo "usuario ja existe";
+   
+    if ($resultado['nome'] == $_POST["nome"] && $resultado['email'] == $_POST["email"] && $resultado['senha'] == $_POST["senha"])
+    {
+        $_SESSION['nome'] = $resultado['nome'];
+        $_SESSION['email'] = $resultado['email'];
+        $_SESSION['senha'] = $resultado['senha'];
     }
-    else {
-        echo "usuario cadastrado";
-        file_put_contents("usuarios.txt", $conteudo, FILE_APPEND);
+    else
+    {
+        echo"<script>
+                alert('Usuário Não Existe!');
+                window.location.href = 'index.php';
+            </script>"; 
     }
+
 ?>
 
 <!DOCTYPE html>
@@ -19,28 +30,100 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tela inicial</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
 </head>
 
 <body>
-    <div class="cortina">
-        <img src="Assets\em_cima-removebg-preview.png" class="img-base" alt="Imagem de fundo">
+    <header>
+        <div>
+            <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
+            <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
+        </div>
+        <form action="index.php">
+            <button type="submit">Tela Inicial</button>
+        </form>
+        <div>
+            <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
+            <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
+            <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
+        </div> 
+    </header>
+    <div id="divEsquerda">
+        <img id="cortina" src="Assets\esquerda e direita.png" alt="">
     </div>
-    <div class="cortinas">
-        <img src="Assets\esquerda-removebg-preview.png" class="cortina-esquerda" alt="cortina esquerda">
-        <img src="Assets\direita-removebg-preview.png" class="cortina-direita" alt="cortina direita"> 
+    <div id="divDireita">
+        <img id="cortina" src="Assets\esquerda e direita.png" alt="">
     </div>
-    <section class="container">
-        <div class="amarela">
-            <h1>lugar teste</h1>
-            <form action="index.php">
-                <button type="submit">Tela Inicial</button>
-            </form>
+<section class="emCartaz">
+  <h1 class="titulo">Em Cartaz</h1>
+
+  <div class="carrossel-wrapper">
+    <button class="btn prev" type="button">&#10094;</button>
+    <div id="carrocelEmCartaz">
+      <a href="filme1.html" class="filme">
+        <div class="divImagem">
+          <img class="inmage" src="Assets\banners filmes\OIP.webp" alt="">
+        </div>
+      </a>
+      <a href="filme2.html" class="filme">
+        <h2>Filme 2</h2>
+      </a>
+      <a href="filme3.html" class="filme">
+        <h2>Filme 3</h2>
+      </a>
+      <a href="filme4.html" class="filme">
+        <h2>Filme 4</h2>
+      </a>
+      <a href="filme3.html" class="filme">
+        <h2>Filme 5</h2>
+      </a>
+      <a href="filme3.html" class="filme">
+        <h2>Filme 6</h2>
+      </a>
+      <a href="filme3.html" class="filme">
+        <h2>Filme 7</h2>
+      </a>
+      <a href="filme3.html" class="filme">
+        <h2>Filme 8</h2>
+      </a>
+      <a href="filme3.html" class="filme">
+        <h2>Filme 9</h2>
+      </a>
+    </div>
+    <button class="btn next" type="button">&#10095;</button>
+  </div>
+</section>
+    <img src="Assets\divisoria de sections.png" alt="" style="margin-top: 3vh;">
+    <section class="preVenda">
+        <h1 class="titulo">Pré Venda</h1>
+        <div id="carrocelPreVenda">
+            <div class="PreVenda">
+                <h1>teste</h1>
+            </div>
+            <div class="PreVenda">
+                <h1>teste</h1>
+            </div>
+            <div class="PreVenda">
+                <h1>teste</h1>
+            </div>
+        </div>
+        <div id="carrocelPreVenda">
+            <div class="PreVenda">
+                <h1>teste</h1>
+            </div>
+            <div class="PreVenda">
+                <h1>teste</h1>
+            </div>
+            <div class="PreVenda">
+                <h1>teste</h1>
+            </div>
         </div>
     </section>
 
 
 
-
+    <script src="script.js"></script>
 </body>
 
 </html>
