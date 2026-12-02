@@ -55,14 +55,14 @@ AEP
      * ~~Meia-entrada~~
      * ~~VIP~~
   2. Código
-- Financeiro
-  1. Histórico de Compras (Gabriel)
+- Financeiro (Beatriz)
+  1. Histórico de Compras
      * Undo
      * Devolver Ingresso ao mapa de assentos
-  3. Relatório de Vendas
+  2. Relatório de Vendas (04/12)
      * QuickSort
      * Busca por código
-  5. Conta de Usurário 
+  3. Conta de Usurário
 - Front-end
   1. HTML e CSS (Gabriel)
      * ~~Tela de Login (Gabriel)~~
