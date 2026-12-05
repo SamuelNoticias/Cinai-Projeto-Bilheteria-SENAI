@@ -1,6 +1,5 @@
 /* Corpo principal */
 *{
-    font-family: "Lekton", bold;
     margin: 0;
     padding: 0px;
     box-sizing: border-box;
@@ -48,13 +47,15 @@ body{
     display: inline-block;
 }
 .textoGuarda{
+    font-family: "Lekton", monospace;
+    font-weight: bold;
     position: absolute;
     left: 50px;
-    bottom: 130px;
+    top: 40px;
     justify-content: center;
     align-items: center;
     padding: 30px;
-    color:#ffffff;
+    color:#00BEB5;
     font-size: 30px;
 }
 
