@@ -1,0 +1,24 @@
+body{
+    background-color: #0A3A66;
+}
+.dias{
+    background-color: #dbe4ec;
+    display: flex;
+    gap: 10px;
+}
+.horarios{
+    background-color: #3d709c;
+    display: flex;
+    gap: 10px;
+}
+.infoFilme{
+    background-color: #dbe4ec;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.sinopse{
+    width: 90%;
+    text-align: justify;
+}

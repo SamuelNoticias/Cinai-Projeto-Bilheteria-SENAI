@@ -61,7 +61,7 @@
   <div class="carrossel-wrapper">
     <button class="btn prev" type="button">&#10094;</button>
     <div id="carrocelEmCartaz">
-      <a href="filme1.html" class="filme">
+      <a href="guardaDoLeao.html" class="filme">
         <div class="divImagem">
           <img class="inmage" src="Assets\banners filmes\OIP.webp" alt="">
         </div>
