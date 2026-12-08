@@ -136,7 +136,7 @@ header{
     padding: 12px 16px;
     cursor: pointer;
     z-index: 10;         /* Garante que o botão fique acima das bordas */
-    border-radius: 4px;
+    border-radius: 1px;
 }
 
 .prev { left: 5px; }

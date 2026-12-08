@@ -23,5 +23,7 @@ function registro(){
 // mostra lista de Ingressos comprados
 function listaIngressos(){}
 
+
+
 registro();
 ?>
