@@ -15,32 +15,31 @@ body{
 
 /* Cabeçalho */
 
-.barraSuperiorDiv{
+header{
     background-color: #52281C;
-    display: flex;
-    justify-content: center;
-    height: 60px;
     width: 100vw;
+}
+.estrelinha{
+    width: 1vw;
+    margin-left: 1%;
+    height: 2vh;
 }
 
 /* Elementos que corportam o filme */
 
 .posterVert{
-    position: absolute;
-    display: flex;
-    top: 43px;
-    left: 30px;
-    justify-content: center;
-    align-items: center;
-    height: 400px;
-    width: 300px;
+    height: 70%;
+    width: 60%;
 }
 
 .infoFilme{
+    width: 100vw;
+    height: 70vh;
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
+    
 }
 .sinopse{
     width: 90%;
@@ -59,9 +58,23 @@ body{
     margin: 10px;
     display: block;
 }
-.sinopseGuarda{
+/*.sinopseGuarda{
     position: relative;
     display: inline-block;
+}
+*/
+.sinopseGuarda{
+    display: flex;
+    background-image: url("padraoPaginaFilmes/SinopseTemp.png");
+    background-size: 100% 100%;
+    font-family: "Lekton", monospace;
+    font-weight: bold;
+    align-items: center;
+    color:#00BEB5; 
+    width: 65%;
+    height: 75%;
+    margin-left: 10px;
+    justify-content: center;
 }
 .textoGuarda{
     font-family: "Lekton", monospace;
@@ -76,9 +89,19 @@ body{
     font-size: 30px;
 }
 
-.capaGuarda{
+/*.capaGuarda{
     position: relative;
     display: inline-block;
+}
+*/
+.capaGuarda{
+    display: flex;
+    width: 22%;
+    height: 85%;
+    background-image: url("padraoPaginaFilmes/FIlmeVertTempl.png");
+    background-size: 100% 100%;
+    justify-content: center;
+    align-items: center;
 }
 
 
@@ -104,8 +127,8 @@ body{
 .XadrezFundo1{
     position: fixed;
     z-index: -1;
-    height: 4000px;
-    width: 200px;
+    height: 100vh;
+    width: 5vw;
     top: 0px;
     left: 0px;
 }
@@ -113,8 +136,8 @@ body{
 .XadrezFundo2{
     position: fixed;
     z-index: -1;
-    height: 4000px;
-    width: 200px;
+    height: 100vh;
+    width: 5vw;
     top: 0px;
     right: 0px;
 }
@@ -141,13 +164,58 @@ body{
     flex-direction: column;
     align-items: center;
 }
+/*
 .iamgemDivisoria{
+    z-index: 1;
     width: 100vw;
     height: 19vh;
     margin-top: 50px;
+    position: relative;
 }
 .sessaoTitulo{
+    z-index: 1;
     display: flex;
     flex-direction: column;
     align-items: center
+}
+.sessaoTitulo2{
+    z-index: 2;
+    position: relative;
+        
+}
+*/
+.sessaoTitulo {
+    position: relative; /* Serve de referência para o texto não escapar da div */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.iamgemDivisoria {
+    margin-top: 50px;
+    width: 100vw;
+    height: 19vh; /* Garante que a imagem ocupe a largura desejada */
+    display: block;
+}
+
+.titulo {
+    position: absolute; /* Faz o texto flutuar por cima da imagem */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centraliza o texto perfeitamente na vertical e horizontal */
+    margin-top: 25px; /* Remove margens padrão do h1 que podem desalinhar o centro */
+    
+    /* Estilização opcional para parecer com a segunda imagem */
+    color: #00BEB5; 
+    font-family: "Lekton", monospace;
+    font-size: 400%;
+}
+.divSinopse{
+    display: flex;
+    width: 90%;
+    height: 70%;
+    flex-direction: column;
+    justify-content: flex-start;
+    font-size: 200%;
+    
 }
