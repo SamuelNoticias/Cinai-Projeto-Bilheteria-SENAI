@@ -11,18 +11,35 @@
 <body>
     <section class="categoria">
         <h2>Categoria</h2>
-        <p>Inteira</p>
-        <p>VIP</p>
-        <p>Meia</p>
+        <div>
+            <div><div>
+                <p>Inteira</p>
+            </div>
+                <p>VIP</p>
+            </div>
+            <div>
+                <p>Meia</p>
+            </div>
+        </div>
     </section>
     <section class= "assentos">
         <h2>Assentos</h2>
     </section>
     <section class= "precos">
         <h2>Preços</h2>
-        <p>Inteira</p>
-        <p>VIP</p>
-        <p>Meia</p>
+        <div>
+            <div><div>
+                <p>Inteira</p>
+                <p>R$ 100,00</p>
+            </div>
+                <p>VIP</p>
+                <p>R$ 150,00</p>
+            </div>
+            <div>
+                <p>Meia</p>
+                <p>R$ 50,00</p>
+            </div>
+        </div>
     </section>
     <section class= "aparenciaFundo">
 
