@@ -26,7 +26,7 @@
     <body>
         <header>
             <div>
-                <!-- tranformar isso em um form que manda o $_SESSION['email']-->>
+                <!-- tranformar isso em um form que manda o $_SESSION['email']-->
                 <a href="../../cadastro.php">cleiton</a>
                 <img class="estrelinha" src="../../Assets/Star 4.png" alt="estrela">
                 <img class="estrelinha" src="../../Assets/Star 4.png" alt="estrela">

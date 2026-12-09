@@ -141,9 +141,4 @@
 
         };
     };
-
-    mostrarAssentos();
-    categoriaIngressos();
-    mostrarAssentos();
-
 ?>
