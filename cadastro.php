@@ -2,15 +2,29 @@
 <?php
     session_start();
     include_once('src/cliente.php');
-
-    $resultado = localizarClientePorEmail($_POST['email']);
+    if(isset($_POST["email"]))
+        {
+            $resultado = localizarClientePorEmail($_POST["email"]);
+        }
     
-   
-    if ($resultado['nome'] == $_POST["nome"] && $resultado['email'] == $_POST["email"] && $resultado['senha'] == $_POST["senha"])
+    else
     {
-        $_SESSION['nome'] = $resultado['nome'];
-        $_SESSION['email'] = $resultado['email'];
-        $_SESSION['senha'] = $resultado['senha'];
+        $resultado = localizarClientePorEmail($_SESSION['email']);
+    }
+    
+    if(isset($_POST["nome"]) && isset($_POST["email"]) && isset($_POST["senha"]))
+    {
+        if ($resultado['nome'] == $_POST["nome"] && $resultado['email'] == $_POST["email"] && $resultado['senha'] == $_POST["senha"])
+            {
+                $_SESSION['nome'] = $resultado['nome'];
+                $_SESSION['email'] = $resultado['email'];
+                $_SESSION['senha'] = $resultado['senha'];
+            }
+    }
+
+    elseif ($resultado['nome'] == $_SESSION['nome'] || $resultado['email'] == $_SESSION['email'] || $resultado['senha'] == $_SESSION['senha'])
+    {
+        
     }
     else
     {
@@ -36,18 +50,18 @@
 
 <body>
     <header>
-        <div>
+        <div class="divHeader">
+            <a class="clicador" href="index.php"><img class="homeButton" src="/src/filmesHtmlCss/padraoPaginaFilmes/homeButton.png" alt=""></a>
             <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
             <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
         </div>
-        <form action="index.php">
-            <button type="submit">Tela Inicial</button>
-        </form>
-        <div>
+        
+        <div class="divHeader">
             <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
             <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
             <img class="estrelinha" src="Assets\Star 4.png" alt="estrela">
-        </div> 
+        </div>
+         
     </header>
     <div id="divEsquerda">
         <img id="cortina" src="Assets\esquerda e direita.png" alt="">

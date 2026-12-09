@@ -1,5 +1,5 @@
 <?php
-    echo $_SESSION['email']
+    session_start();
 ?>
 
 <!DOCTYPE html>
@@ -25,9 +25,12 @@
 </head>
     <body>
         <header>
-            <div>
-                <!-- tranformar isso em um form que manda o $_SESSION['email']-->
-                <a href="../../cadastro.php">cleiton</a>
+            <div class="divHeader">
+                <a href="../../cadastro.php"><img class="botaoVoltar" src="../filmesHtmlCss/padraoPaginaFilmes/seta voltar.png" alt=""></a>
+                <img class="estrelinha" src="../../Assets/Star 4.png" alt="estrela">
+                <img class="estrelinha" src="../../Assets/Star 4.png" alt="estrela">
+            </div>
+            <div class="divHeader">
                 <img class="estrelinha" src="../../Assets/Star 4.png" alt="estrela">
                 <img class="estrelinha" src="../../Assets/Star 4.png" alt="estrela">
             </div>

@@ -16,13 +16,20 @@ body{
 /* Cabeçalho */
 
 header{
+    display: flex;
     background-color: #52281C;
     width: 100vw;
+    justify-content: space-between;
 }
 .estrelinha{
-    width: 1vw;
-    margin-left: 1%;
-    height: 2vh;
+    width: 20px;
+    height: 20px;
+}
+.botaoVoltar{
+    width: 20px;
+    height: 25px;
+    margin-right: 10px;
+    margin-top:3px;
 }
 
 /* Elementos que corportam o filme */
@@ -218,4 +225,12 @@ header{
     justify-content: flex-start;
     font-size: 200%;
     
+}
+.divHeader{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 1%;
+    margin-top: 3px;
+    margin-right: 1%;
 }

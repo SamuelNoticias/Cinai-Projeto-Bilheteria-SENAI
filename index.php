@@ -12,26 +12,25 @@
 <body>
     <section class="container">
         <div class="amarela">
-            <h1 class="dentro">Entrar:</h1>
+            <h1>Entrar</h1>
             <form class="formulario" action="cadastro.php" method="POST">
-                <label for="nome">Nome:</label>
-
-                <input type="text" name="nome" placeholder="Insira Nome Aqui">
-
-                <label for="email">Email:</label>
-
-                <input type="email" name="email" placeholder="Insira Email Aqui">
-
-                <label for="senha">Senha:</label>
-
-                <input type="password" name="senha" placeholder="Insira Senha Aqui">
-
+                <div class="divSemButao">
+                    <label for="nome">Nome:</label>
+                    <input type="text" name="nome" placeholder="Insira Nome Aqui">
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" placeholder="Insira Email Aqui">
+                    <label for="senha">Senha:</label>
+                    <input type="password" name="senha" placeholder="Insira Senha Aqui">
+                </div>
                 <br>
-                <button type="submit">Enviar</button>
+                <div class="esticar">
+                    <button type="submit" class="botao">Enviar</button>
+                </div>
+
             </form>
-            <form class="formulario" action="criarConta.php" method="POST">
-                <button type="submit">Criar Conta</button>
-            </form>
+
+            <button class="botao"><a href="criarConta.php">Criar Conta</a></button>
+
         </div>
     </section>
 
