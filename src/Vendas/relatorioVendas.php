@@ -22,5 +22,4 @@ function buscaRelatorio(){}
  * Separar a array entre partes para percorre-la e ordenala, não criando outros arrays
  * mas ponteiros de indicação que "separam" essas partes
  */
-function sort(){};
 ?>
