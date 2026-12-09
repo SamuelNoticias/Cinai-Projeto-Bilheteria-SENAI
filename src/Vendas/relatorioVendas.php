@@ -14,6 +14,7 @@
 // cada compra de cada filme é registrada la
 function registroRelatorio(){}
 
+
 function buscaRelatorio(){}
 
 // ordenação do relatório de vendas por valor ou nome do cliente (QuickSort/Bubble)
@@ -21,6 +22,4 @@ function buscaRelatorio(){}
  * Separar a array entre partes para percorre-la e ordenala, não criando outros arrays
  * mas ponteiros de indicação que "separam" essas partes
  */
-function QuickRelatorio(){}
-
 ?>
