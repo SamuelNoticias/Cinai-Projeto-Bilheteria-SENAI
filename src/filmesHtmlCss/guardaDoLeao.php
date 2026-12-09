@@ -1,3 +1,7 @@
+<?php
+    echo $_SESSION['email']
+?>
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -20,9 +24,17 @@
     <title>Guarda do Leão</title>
 </head>
     <body>
-            <div class="barraSuperiorDiv">
+        <header>
+            <div>
+                <!-- tranformar isso em um form que manda o $_SESSION['email']-->>
+                <a href="../../cadastro.php">cleiton</a>
+                <img class="estrelinha" src="../../Assets/Star 4.png" alt="estrela">
+                <img class="estrelinha" src="../../Assets/Star 4.png" alt="estrela">
+            </div>
+        </header>
 
             </div>
+            <!-- 
             <section class="infoFilme">
                 <div class="capaGuarda">
                     <img src="padraoPaginaFilmes/FIlmeVertTempl.png" alt="guarda do leão" class="posterGuarda">
@@ -30,7 +42,7 @@
                             <img src="/Assets/banners filmes/guardaDoLeaoVertical.webp" alt="poster vertical" class="posterVert">
                         </div>
                 </div>
-                <!-- Sinopse -->
+                
                 <div class="sinopseGuarda">
                     <img src="padraoPaginaFilmes/SinopseTemp.png" alt="sinopse" class="sino">
                         <div class="textoGuarda">
@@ -39,18 +51,27 @@
                         </div>
                 </div>
             </section>
-
+            -->
+            <section class="infoFilme">
+                <div class="capaGuarda">
+                    <img src="/Assets/banners filmes/guardaDoLeaoVertical.webp" alt="poster vertical" class="posterVert">
+                </div>
+                
+                <div class="sinopseGuarda">
+                    <div class="divSinopse">
+                        <h2>Sinopse</h2>
+                        <p>Sequência dos filmes sobre O Rei Leão, acompanhando Kion, filho de Simba, enquanto ele reúne um time de animais para ajudar a proteger sua terra.</p>
+                    </div>
+                </div>
+            </section>
                 <!-- Parte das Sessões e tals -->
 
-        <div class="xadrezFundo">
+        <section class="xadrezFundo">
             <img src="padraoPaginaFilmes/xadrezFundo.png" alt="xadrez" class="XadrezFundo1">
             <img src="padraoPaginaFilmes/xadrezFundo.png" alt="xadrez" class="XadrezFundo2">
-            <section>
-                
-            </section>
             <section class="sessoes">
                 <div class="sessaoTitulo">
-                    <h1>jorge</h1>
+                    <h1 class="titulo">Sessões</h1>
                     <img src="../../Assets/sessoesDivisoria.png" alt="" class="iamgemDivisoria">
                 </div>
                 
@@ -95,7 +116,7 @@
                         
                     </div>
                 </div>
-            </div>
+            </section>
         </section>
     </body>
 </html>
