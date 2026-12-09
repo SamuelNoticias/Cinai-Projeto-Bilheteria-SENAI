@@ -6,6 +6,11 @@
 }
 body{
     background-color: #0A3A66;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
 }
 
 /* Cabeçalho */
@@ -85,14 +90,15 @@ body{
     gap: 10px;
 }
 .horarios{
-    background-color: #3d709c;
     display: flex;
     gap: 10px;
 }
 
 .xadrezFundo{
     position: relative;
-    display: inline-block;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .XadrezFundo1{
@@ -113,8 +119,14 @@ body{
     right: 0px;
 }
 .sessoes{
+    width: 74vw;
+    height: 50vh;
     position: relative;
-    display: inline-block;
+    display: flex;
+    background-color: #c0b1a3;
+    margin-bottom: 100px;
+    flex-direction: column;
+    align-items: center;
 }
 .backgroundSess{
     position: fixed;
@@ -123,4 +135,19 @@ body{
     width: 2000px;
     left: 950px;
     display: block;
+}
+.sessaoInfo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.iamgemDivisoria{
+    width: 100vw;
+    height: 19vh;
+    margin-top: 50px;
+}
+.sessaoTitulo{
+    display: flex;
+    flex-direction: column;
+    align-items: center
 }
