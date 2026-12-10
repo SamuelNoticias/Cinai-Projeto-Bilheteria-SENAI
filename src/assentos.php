@@ -10,7 +10,7 @@
         ],
         "VIP" => [
                 [0,0,0,0,0],
-                [0,0,0,0,0],  
+                [0,0,0,0,0],
         ],
         "Meia-Entrada" => [
                 [0,0,0,0,0], 
@@ -141,4 +141,10 @@
 
         };
     };
+    
+    mostrarAssentos();
+    categoriaIngressos();
+    mostrarAssentos();
+    desocuparAssentos();
+    mostrarAssentos();
 ?>
