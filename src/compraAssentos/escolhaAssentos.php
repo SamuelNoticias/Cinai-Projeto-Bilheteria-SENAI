@@ -1,3 +1,7 @@
+<?php
+    include "../src/assentos.php"
+?>
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
