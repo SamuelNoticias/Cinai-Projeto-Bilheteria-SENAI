@@ -77,46 +77,12 @@
                     <h1 class="titulo">Sessões</h1>
                     <img src="../../Assets/sessoesDivisoria.png" alt="" class="iamgemDivisoria">
                 </div>
-                
-
-                <div class="imagemseila">
-                    
-                </div>
-
+                <br>
                 <div class="sessaoInfo">
-                    <h2>Sessões</h2>
                     <div class="dias">
-                        <h3 class="dia">DOM</h3>
-                        <h3 class="dia">SEG</h3>
-                        <h3 class="dia">TER</h3>
-                        <h3 class="dia">QUA</h3>
-                        <h3 class="dia">QUI</h3>
-                        <h3 class="dia">SEX</h3>
-                        <h3 class="dia">SAB</h3>
-                    </div>
-                    
-                    <h2>Horários</h2>
-                    <p class="sala">sala 1</p>
-                    <div class="horarios">
-                        <p class="horario">00:00</p>
-                        <p class="horario">03:00</p>
-                        <p class="horario">06:00</p>
-                        <p class="horario">09:00</p>
-                    </div>
-                    <p class="sala">sala 2</p>
-                    <div class="horarios">
-                        <p class="horario">12:00</p>
-                        <p class="horario">15:00</p>
-                        <p class="horario">18:00</p>
-                        <p class="horario">21:00</p>
-                    </div>
-                    <p class="sala">sala 3</p>
-                    <div class="horarios">
-                        <p class="horario">22:00</p>
-                        <p class="horario">23:00</p>
-                        <p class="horario">00:00</p>
-                        <p class="horario">01:00</p>
-                        
+                        <div class="divIrParaEscolher">
+                            <a class="irParaEscolher" href="../compraAssentos/escolhaAssentos.php"><p class="segunda">Seg:</p><p class="horas">00:01</p></a>
+                        </div>
                     </div>
                 </div>
             </section>

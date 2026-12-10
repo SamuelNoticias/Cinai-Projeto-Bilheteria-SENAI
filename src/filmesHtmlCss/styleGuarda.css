@@ -115,9 +115,11 @@ header{
 /*Configuração das Sessões*/
 
 .dias{
-    background-color: #dbe4ec;
+    width: 90%;
+    height: 50%;
     display: flex;
     gap: 10px;
+    flex-direction: row;
 }
 .horarios{
     display: flex;
@@ -150,11 +152,11 @@ header{
 }
 .sessoes{
     width: 74vw;
-    height: 50vh;
+    height: 55vh;
     position: relative;
     display: flex;
     background-color: #c0b1a3;
-    margin-bottom: 100px;
+    margin-bottom: 1%;
     flex-direction: column;
     align-items: center;
 }
@@ -167,6 +169,8 @@ header{
     display: block;
 }
 .sessaoInfo{
+    width: 74vw;
+    height: 50vh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -233,4 +237,26 @@ header{
     margin-left: 1%;
     margin-top: 3px;
     margin-right: 1%;
+}
+.irParaEscolher{
+    text-decoration: none;
+    font-size: 200%;
+    color: #00BEB5;
+}
+.divIrParaEscolher{
+    display: flex;
+    width: 15%;
+    background-color: #A4978C;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.segunda{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.horas{
+    font-size: 150%;
+    color: #52281C;
 }

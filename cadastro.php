@@ -20,19 +20,20 @@
                 $_SESSION['email'] = $resultado['email'];
                 $_SESSION['senha'] = $resultado['senha'];
             }
+        if ($resultado['nome'] != $_POST["nome"] || $resultado['email'] != $_POST["email"] || $resultado['senha'] != $_POST["senha"])
+        {
+            echo"<script>
+                    alert('Usuário Não Existe!');
+                    window.location.href = 'index.php';
+                </script>"; 
+        }
     }
 
     elseif ($resultado['nome'] == $_SESSION['nome'] || $resultado['email'] == $_SESSION['email'] || $resultado['senha'] == $_SESSION['senha'])
     {
         
     }
-    else
-    {
-        echo"<script>
-                alert('Usuário Não Existe!');
-                window.location.href = 'index.php';
-            </script>"; 
-    }
+
 
 ?>
 
