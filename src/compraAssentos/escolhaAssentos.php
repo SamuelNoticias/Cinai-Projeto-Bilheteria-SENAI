@@ -1,3 +1,8 @@
+<?php
+    include "../assentos.php";
+    $plateia = json_decode(file_get_contents("plateia.json"), true);
+?>
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -64,79 +69,367 @@
                 <!-- Fileira 0 -->
                 <div class="divAssentos">
                     <p class="numFileira">0</p>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 0-0"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 0-1"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 0-2"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 0-3"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 0-4"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 0-5"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 0-6"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 0-7"></button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][0][0] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][0][1] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][0][2] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][0][3] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][0][4] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][0][5] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][0][6] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][0][7] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
                 </div>
 
                 <!-- Fileira 1 -->
                 <div class="divAssentos">
                     <p class="numFileira">1</p>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 1-0"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 1-1"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 1-2"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 1-3"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 1-4"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 1-5"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 1-6"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 1-7"></button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][1][0] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][1][1] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][1][2] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][1][3] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][1][4] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][1][5] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][1][6] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Inteira"][1][7] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
                 </div>
 
                 <!-- Fileira 2 -->
                 <div class="divAssentos">
                     <p class="numFileira">2</p>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 2-0"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 2-1"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 2-2"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 2-3"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 2-4"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 2-5"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 2-6"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 2-7"></button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][0][0] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][0][1] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][0][2] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][0][3] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][0][4] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][0][5] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][0][6] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][0][7] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
                 </div>
 
                 <!-- Fileira 3 -->
                 <div class="divAssentos">
                     <p class="numFileira">3</p>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 3-0"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 3-1"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 3-2"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 3-3"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 3-4"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 3-5"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 3-6"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 3-7"></button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][1][0] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][1][1] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][1][2] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][1][3] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][1][4] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][1][5] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][1][6] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["VIP"][1][7] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
                 </div>
 
                 <!-- Fileira 4 -->
                 <div class="divAssentos">
                     <p class="numFileira">4</p>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 4-0"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 4-1"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 4-2"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 4-3"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 4-4"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 4-5"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 4-6"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 4-7"></button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][0][0] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][0][1] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][0][2] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][0][3] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][0][4] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][0][5] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][0][6] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][0][7] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
                 </div>
 
                 <!-- Fileira 5 -->
                 <div class="divAssentos">
                     <p class="numFileira">5</p>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 5-0"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 5-1"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 5-2"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 5-3"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 5-4"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 5-5"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 5-6"></button>
-                    <button type="button" class="btnAssento"><img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="Assento 5-7"></button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][1][0] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][1][1] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][1][2] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][1][3] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][1][4] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][1][5] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][1][6] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
+                    <button type="button" class="btnAssento">
+                        <?php if ($plateia["Meia-Entrada"][1][7] == 1): ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assSel.png" alt="">
+                        <?php else: ?>
+                            <img class="imagemAssento" src="../compraAssentos/padraoPaginaAssentos/Templates/assDef.png" alt="">
+                        <?php endif; ?>
+                    </button>
                 </div>
             </div>
         </section>
@@ -173,8 +466,11 @@
                     <img class="retangulo" src="../compraAssentos/padraoPaginaAssentos/Templates/retangulo marrom.png" alt="">
                 </div>
             </div>
+            <form class="formulario" action="../compraAssentos/comprafeita.php" method="post">
+                <input type="hidden" name="plateia_atualizada" id="inputPlateia">
+                <button type="submit" class="btnContinuar">Continuar</button>
+            </form>
 
-            <button type="button" class="btnContinuar">Continuar</button>
         </section>
     </section>
 
@@ -183,6 +479,9 @@
         <br>
         <br>
     </footer>
+    <script>
+        const plateiaDoPhp = <?php echo json_encode($plateia); ?>;
+    </script>
     <script src="script.js"></script>
 </body>
 

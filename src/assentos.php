@@ -4,17 +4,16 @@
     $GLOBALS['opcao'] = 0;
     $GLOBALS['plateia'] = [
         "Inteira" => [
-                [0,0,0,0,0], //linha [0]
-                [0,0,0,0,0], //linha [1]
-                [0,0,0,0,0], //linha [2]
+                [0,0,0,0,0,0,0,0], //linha [0]
+                [0,0,0,0,0,0,0,0], //linha [1]
         ],
         "VIP" => [
-                [0,0,0,0,0],
-                [0,0,0,0,0],
+                [0,0,0,0,0,0,0,0],
+                [0,0,0,0,0,0,0,0],  
         ],
         "Meia-Entrada" => [
-                [0,0,0,0,0], 
-                [0,0,0,0,0],
+                [0,0,0,0,0,0,0,0], 
+                [0,0,0,0,0,0,0,0],
         ],
      ];
 
@@ -22,6 +21,11 @@
      * ocuparAssentos() =
      *  Permitir a escolha de assentos e retornar os assentos ocupados
     */
+    function ocuparAssentos(){
+        $plateia = json_decode(file_get_contents("../compraAssentos/plateia.json"),true);
+        var_dump($plateia);
+    };
+
     function ocuparAssentosInteiro(){ // int $linha, int $coluna
         echo "Escolha seu assento: \n";        
         global $linha;
@@ -141,10 +145,4 @@
 
         };
     };
-    
-    mostrarAssentos();
-    categoriaIngressos();
-    mostrarAssentos();
-    desocuparAssentos();
-    mostrarAssentos();
 ?>

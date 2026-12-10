@@ -109,33 +109,10 @@
     <button class="btn next" type="button">&#10095;</button>
   </div>
 </section>
-    <img src="Assets\divisoria de sections.png" alt="" style="margin-top: 3vh;">
-    <section class="preVenda">
-        <h1 class="titulo">Pré Venda</h1>
-        <div id="carrocelPreVenda">
-            <div class="PreVenda">
-                <h1>teste</h1>
-            </div>
-            <div class="PreVenda">
-                <h1>teste</h1>
-            </div>
-            <div class="PreVenda">
-                <h1>teste</h1>
-            </div>
-        </div>
-        <div id="carrocelPreVenda">
-            <div class="PreVenda">
-                <h1>teste</h1>
-            </div>
-            <div class="PreVenda">
-                <h1>teste</h1>
-            </div>
-            <div class="PreVenda">
-                <h1>teste</h1>
-            </div>
-        </div>
-    </section>
-
+    
+    <footer>
+        <img src="Assets\divisoria de sections.png" alt="" style="margin-top: 3vh;">
+    </footer>
 
 
     <script src="script.js"></script>
